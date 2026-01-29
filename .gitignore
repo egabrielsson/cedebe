@@ -1,0 +1,85 @@
+# C++ build
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+*.lo
+*.def
+*.exp
+*.pdb
+*.idb
+*.class
+*.pch
+*.ilk
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build/
+
+# Qt
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.qmake.stash
+*.pro.user.*
+
+# Code::Blocks
+*.depend
+*.layout
+
+# CLion
+.idea/
+*.iml
+
+# Xcode
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata
+*.xcodeproj
+
+# Visual Studio
+*.vcxproj*
+*.sln
+*.vcproj*
+*.ncb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Other
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+*.pyc
+*.pyo
+*.class
+*.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Test output
+/test-output/
+/test-results/
+
+# Custom
+.DS_Store
